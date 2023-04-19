@@ -19,4 +19,4 @@ Welcome to the study wiki!
 
 [미생성 문서1](https://github.com/tapp1234/study/wiki/미생성)
 
-[[미생성 문서2]
+[[미생성 문서2]]
